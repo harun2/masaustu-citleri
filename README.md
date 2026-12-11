@@ -1,7 +1,7 @@
 <div align="center">
   <img src="docs/logo.png" alt="Masaüstü Çitleri" width="112" />
   <h1>Masaüstü Çitleri</h1>
-  <p><strong>Windows 10 &amp; 11 için hafif, modern ve yarı saydam masaüstü simge düzenleyici</strong></p>
+  <p><strong>Stardock Fences ücretsiz alternatifi — Windows 10 &amp; 11 için hafif, modern ve yarı saydam masaüstü simge düzenleyici</strong></p>
 
   <p>
     <a href="https://github.com/harun2/masaustu-citleri/releases/latest">
