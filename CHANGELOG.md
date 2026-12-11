@@ -1,6 +1,6 @@
 # Sürüm Geçmişi ve Versiyonlama Kuralı — Masaüstü Çitleri
 
-**Mevcut Sürüm:** `1.4.1`
+**Mevcut Sürüm:** `1.4.2`
 
 ## Versiyonlama Kuralı (Sonraki Güncellemeler İçin)
 - Her yeni güncellemede sürüm numarası otomatik olarak artırılır:
@@ -16,6 +16,10 @@
 ---
 
 ## Sürüm Geçmişi
+
+### v1.4.2
+- **Bu Bilgisayar, Geri Dönüşüm Kutusu, Ağ, Denetim Masası** gibi sistem simgeleri çite gönderildiğinde masaüstündeki orijinalleri otomatik olarak gizlenir (`HideDesktopIcons`) ve masaüstü yenilenir.
+- Bu simgeler çitten masaüstüne geri gönderildiğinde veya *Tüm Simgeleri Geri Yükle* çalıştırıldığında orijinalleri masaüstünde otomatik olarak geri görünür hale gelir.
 
 ### v1.4.1
 - `Folder` ve doğrudan `CLSID` (`Bu Bilgisayar`, `Geri Dönüşüm Kutusu`) sağ tık menüleri eklendi.
