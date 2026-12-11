@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masaüstü Çitleri — Windows Masaüstü Simge Düzenleyici</title>
+  <link rel="icon" href="logo.png" type="image/png" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: rgba(24, 30, 48, 0.72);
+      --border: rgba(255, 255, 255, 0.11);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-2: #06b6d4;
+      --success: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(900px 500px at 15% -10%, rgba(59, 130, 246, 0.25), transparent 60%),
+        radial-gradient(800px 500px at 85% 0%, rgba(6, 182, 212, 0.20), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container { max-width: 1060px; margin: 0 auto; padding: 32px 20px 72px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 56px; flex-wrap: wrap; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
+    .brand img { width: 42px; height: 42px; border-radius: 10px; }
+    .brand span { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.01em; }
+    .nav-links { display: flex; gap: 18px; align-items: center; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.95rem; transition: color 0.15s; }
+    .nav-links a:hover { color: var(--text); }
+
+    .hero {
+      text-align: center;
+      padding: 40px 24px 48px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      backdrop-filter: blur(18px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      margin-bottom: 48px;
+    }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(59, 130, 246, 0.16);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      color: #93c5fd; font-size: 0.85rem; font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 3.1rem);
+      font-weight: 800; letter-spacing: -0.025em;
+      margin-bottom: 14px;
+      background: linear-gradient(135deg, #ffffff 30%, #93c5fd 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      max-width: 650px; margin: 0 auto 28px;
+      color: var(--muted); font-size: 1.08rem;
+    }
+    .cta-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 13px 24px; border-radius: 12px;
+      font-weight: 600; font-size: 0.98rem; text-decoration: none;
+      transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #ffffff;
+      box-shadow: 0 10px 28px rgba(59, 130, 246, 0.35);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(59, 130, 246, 0.45); }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .btn-secondary:hover { background: rgba(255, 255, 255, 0.11); transform: translateY(-1px); }
+    .meta-note { margin-top: 16px; font-size: 0.85rem; color: var(--muted); }
+
+    .section-title {
+      font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; letter-spacing: -0.015em;
+    }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px; margin-bottom: 52px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 22px;
+      backdrop-filter: blur(12px);
+    }
+    .card .icon { font-size: 1.55rem; margin-bottom: 10px; }
+    .card h3 { font-size: 1.05rem; margin-bottom: 6px; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+
+    .releases { display: flex; flex-direction: column; gap: 16px; margin-bottom: 48px; }
+    .release-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 22px 24px;
+    }
+    .release-head {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 10px; margin-bottom: 10px;
+    }
+    .release-tag {
+      display: inline-block; padding: 3px 10px; border-radius: 8px;
+      background: rgba(16, 185, 129, 0.16); color: #6ee7b7;
+      font-weight: 700; font-size: 0.86rem;
+    }
+    .release-date { color: var(--muted); font-size: 0.86rem; }
+    .release-body { color: #cbd5e1; font-size: 0.93rem; white-space: pre-line; }
+    .release-assets { margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap; }
+    .asset-pill {
+      font-size: 0.84rem; padding: 6px 12px; border-radius: 8px;
+      background: rgba(59, 130, 246, 0.14); border: 1px solid rgba(59, 130, 246, 0.3);
+      color: #bfdbfe; text-decoration: none;
+    }
+    .asset-pill:hover { background: rgba(59, 130, 246, 0.25); }
+
+    footer {
+      text-align: center; color: var(--muted); font-size: 0.88rem;
+      border-top: 1px solid var(--border); padding-top: 24px;
+    }
+    footer a { color: #93c5fd; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="#">
+        <img src="logo.png" alt="Logo" />
+        <span>Masaüstü Çitleri</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#ozellikler">Özellikler</a>
+        <a href="#surumler">Sürüm Geçmişi</a>
+        <a href="https://github.com/harun2/masaustu-citleri" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="badge" id="latest-badge">✨ Güncel Sürüm: v1.4.1 • Windows 10 &amp; 11</div>
+      <h1>Masaüstünü Şık Çitlerle Düzenle</h1>
+      <p>
+        Yarı saydam, özelleştirilebilir renkli çitler, canlı Klasör Portalları, akıllı otomatik sınıflandırma
+        ve Explorer sağ tık entegrasyonuyla Windows masaüstünü saniyeler içinde düzenli hale getir.
+      </p>
+      <div class="cta-row">
+        <a id="btn-setup" class="btn btn-primary" href="https://github.com/harun2/masaustu-citleri/releases/latest">
+          ⬇️ Kurulum Dosyasını İndir (Setup)
+        </a>
+        <a class="btn btn-secondary" href="#surumler">
+          📋 Sürüm Geçmişi
+        </a>
+      </div>
+      <div class="meta-note" id="release-meta">
+        Ücretsiz • Normal kullanıcı yetkisiyle kurulur (yönetici şifresi istemez)
+      </div>
+    </section>
+
+    <h2 class="section-title" id="ozellikler">Öne Çıkan Özellikler</h2>
+    <section class="grid">
+      <div class="card">
+        <div class="icon">🎨</div>
+        <h3>Renkli Cam Temalar &amp; Saydamlık</h3>
+        <p>Her çit için ayrı renk (otomatik yazı kontrastı) ve canlı önizlemeli %10–%100 saydamlık ayarı.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📁</div>
+        <h3>Canlı Klasör Portalları</h3>
+        <p>Bilgisayarındaki herhangi bir gerçek klasörü masaüstünde canlı bir çit penceresi olarak görüntüle.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🖱️</div>
+        <h3>Explorer Sağ Tık Entegrasyonu</h3>
+        <p>Dosya, klasör, sürücü veya boş alana sağ tıklayıp tek tıkla çitlere gönder ya da otomatik dağıt.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🛡️</div>
+        <h3>Win + D Koruması &amp; Quick Hide</h3>
+        <p>Masaüstünü Göster'de çitler kaybolmaz. Boş alana çift tıklayarak tüm çitleri anında gizle/aç.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🖼️</div>
+        <h3>Resim Önizleme &amp; Manuel Sıralama</h3>
+        <p>Görseller küçük önizlemeyle görünür; simgeleri sürükleyerek istediğin sıraya dizebilirsin.</p>
+      </div>
+      <div class="card">
+        <div class="icon">💾</div>
+        <h3>Yedekleme &amp; Güvenli Geri Yükleme</h3>
+        <p>Tüm düzenini tek .zip arşiviyle yedekle veya tek tıkla tüm simgeleri masaüstüne geri taşı.</p>
+      </div>
+    </section>
+
+    <h2 class="section-title" id="surumler">Sürüm Geçmişi ve Değişiklikler</h2>
+    <section class="releases" id="release-list">
+      <div class="release-card">
+        <div class="release-head">
+          <span class="release-tag">v1.4.1</span>
+          <span class="release-date">Yükleniyor...</span>
+        </div>
+        <div class="release-body">Sürüm notları GitHub üzerinden alınıyor...</div>
+      </div>
+    </section>
+
+    <footer>
+      Masaüstü Çitleri • <a href="https://github.com/harun2/masaustu-citleri" target="_blank" rel="noopener">GitHub Deposu</a> • Tüm sürümler otomatik olarak güncellenir.
+    </footer>
+  </div>
+
+  <script>
+    const REPO = "harun2/masaustu-citleri";
+
+    async function loadReleases() {
+      const listEl = document.getElementById("release-list");
+      try {
+        const res = await fetch(`https://api.github.com/repos/${REPO}/releases`);
+        if (!res.ok) throw new Error("API yanıt vermedi");
+        const releases = await res.json();
+        if (!Array.isArray(releases) || releases.length === 0) return;
+
+        const latest = releases[0];
+        document.getElementById("latest-badge").textContent =
+          `✨ Güncel Sürüm: ${latest.tag_name} • Windows 10 & 11`;
+
+        const setupAsset = (latest.assets || []).find(a => a.name.toLowerCase().includes("setup"));
+        if (setupAsset) {
+          const btn = document.getElementById("btn-setup");
+          btn.href = setupAsset.browser_download_url;
+          btn.textContent = `⬇️ Kurulum Dosyasını İndir (${latest.tag_name} • ${(setupAsset.size / 1048576).toFixed(1)} MB)`;
+        }
+
+        listEl.innerHTML = "";
+        for (const rel of releases) {
+          const card = document.createElement("div");
+          card.className = "release-card";
+
+          const dateStr = rel.published_at
+            ? new Date(rel.published_at).toLocaleDateString("tr-TR", {
+                year: "numeric", month: "long", day: "numeric"
+              })
+            : "";
+
+          const head = document.createElement("div");
+          head.className = "release-head";
+          head.innerHTML = `<span class="release-tag">${rel.tag_name}</span><span class="release-date">${dateStr}</span>`;
+
+          const body = document.createElement("div");
+          body.className = "release-body";
+          body.textContent = rel.body || "Yeni sürüm yayınlandı.";
+
+          card.appendChild(head);
+          card.appendChild(body);
+
+          if (rel.assets && rel.assets.length > 0) {
+            const assetsDiv = document.createElement("div");
+            assetsDiv.className = "release-assets";
+            for (const a of rel.assets) {
+              const link = document.createElement("a");
+              link.className = "asset-pill";
+              link.href = a.browser_download_url;
+              link.textContent = `⬇️ ${a.name} (${(a.size / 1048576).toFixed(1)} MB)`;
+              assetsDiv.appendChild(link);
+            }
+            card.appendChild(assetsDiv);
+          }
+
+          listEl.appendChild(card);
+        }
+      } catch (err) {
+        listEl.innerHTML = `
+          <div class="release-card">
+            <div class="release-head"><span class="release-tag">v1.4.1</span></div>
+            <div class="release-body">Sürüm listesi için <a href="https://github.com/${REPO}/releases" style="color:#93c5fd">GitHub Releases</a> sayfasını ziyaret edebilirsiniz.</div>
+          </div>`;
+      }
+    }
+    loadReleases();
+  </script>
+</body>
+</html>
