@@ -1,0 +1,44 @@
+# Sürüm Geçmişi ve Versiyonlama Kuralı — Masaüstü Çitleri
+
+**Mevcut Sürüm:** `1.4.1`
+
+## Versiyonlama Kuralı (Sonraki Güncellemeler İçin)
+- Her yeni güncellemede sürüm numarası otomatik olarak artırılır:
+  - **Hata düzeltmesi / ince ayar:** Yama sürümü artırılır (`1.4.1` → `1.4.2`).
+  - **Yeni özellik:** Minör sürüm artırılır (`1.4.1` → `1.5.0`).
+- Sürüm güncellenirken senkron tutulacak dosyalar:
+  1. `main.py` → `APP_VERSION`
+  2. `installer.iss` → `#define AppVersion`
+  3. `CHANGELOG.md` → Mevcut sürüm ve yeni madde
+  4. `README.md` → Sürüm rozeti ve indirme bağlantısı
+  *(Not: `build.py`, sürüm numarasını `main.py` içindeki `APP_VERSION` değişkeninden otomatik okur ve `.exe` dosya özelliklerine gömer. GitHub yayınında yalnızca `README.md`, `CHANGELOG.md`, `docs/` ve `MasaustuCitleri-Setup-v*.exe` yüklenir; kaynak kod yüklenmez.)*
+
+---
+
+## Sürüm Geçmişi
+
+### v1.4.1
+- `Folder` ve doğrudan `CLSID` (`Bu Bilgisayar`, `Geri Dönüşüm Kutusu`) sağ tık menüleri eklendi.
+- Sağ tık alt menüsüne **"+ Yeni Çit Oluştur ve Gönder"** seçeneği eklendi (çoklu seçimde hepsi aynı yeni çitte toplanır).
+
+### v1.4.0
+- Proje geneline sürüm numarası (`1.4.0`), sistem tepsisi **Hakkında** penceresi ve Windows `.exe` / Setup dosya sürüm bilgisi eklendi.
+- Sanal sistem simgeleri (`Bu Bilgisayar`, `Geri Dönüşüm Kutusu`, `Ağ`, `Denetim Masası`, `Kullanıcı Dosyaları`) ve disk sürücüleri (`C:\`, `D:\`) için otomatik `.lnk` kısayol oluşturma desteği eklendi.
+- Her çit için ayrı **Renk** seçimi (7 hazır cam tonu + özel renk seçici + otomatik yazı kontrastı) ve canlı önizlemeli **Saydamlık** kaydırıcısı ile tepsiden toplu saydamlık ayarı eklendi.
+
+### v1.3.0
+- Çit içinden `Del` tuşu ve sağ tık ile onaylı öğe silme (Vault'tan kaldırıp Geri Dönüşüm Kutusu'na taşıma) eklendi.
+- Explorer sağ tık menüleri eklendi: **Masaüstü Çitine Gönder** ve boş alandan **Masaüstü Çitleri ile Düzenle** (Dokümanlar, Görseller, Müzikler, Videolar, Programlar, Arşivler).
+
+### v1.2.0
+- Çit içinde sürükle-bırak ile **manuel simge sıralama** eklendi.
+- Resim dosyaları için orantılı, çerçeveli **küçük resim (thumbnail)** önizleme desteği eklendi.
+- Masaüstüne geri taşınan `.lnk` kısayolları için `SHChangeNotify` ikon önbelleği yenileme eklendi.
+
+### v1.1.0
+- `QListView` yer tutucu ikon ve ızgara boyutu düzeltildi (simgelerin yarım görünmesi ve 2. satır kesilmesi giderildi).
+- `Win + D` / "Masaüstünü Göster" koruması `place_above_desktop` ve `GWLP_HWNDPARENT` ile masaüstü penceresinin hemen üstünde kalacak şekilde düzeltildi.
+- Inno Setup (`installer.iss`) kurulum/kaldırma sırasında çalışan uygulamayı otomatik kapatacak şekilde güncellendi.
+
+### v1.0.0
+- İlk tam sürüm: yarı saydam çitler, Klasör Portalları, yapışkan hizalama (snapping), akıllı kurallar, hızlı arama, `Quick Hide`, çoklu monitör koruması, `.zip` yedekleme/geri yükleme ve tek `.exe` derlemesi.
