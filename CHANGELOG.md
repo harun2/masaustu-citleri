@@ -1,6 +1,6 @@
 # Sürüm Geçmişi ve Versiyonlama Kuralı — Masaüstü Çitleri
 
-**Mevcut Sürüm:** `1.4.2`
+**Mevcut Sürüm:** `1.5.0`
 
 ## Versiyonlama Kuralı (Sonraki Güncellemeler İçin)
 - Her yeni güncellemede sürüm numarası otomatik olarak artırılır:
@@ -16,6 +16,12 @@
 ---
 
 ## Sürüm Geçmişi
+
+### v1.5.0
+- **Çit Altına Masaüstü Simgesi Gelmemesi:** Masaüstüne yeni dosya veya klasör kaydedildiğinde, ya da çit taşınıp boyutlandırıldığında çitlerin altına düşen masaüstü simgeleri Stardock Fences benzeri şekilde otomatik olarak en yakın boş masaüstü alanına taşınır.
+- **Otomatik GitHub Güncelleme Bildirimi:** Uygulama yeni bir sürüm yayınlandığında arka planda GitHub Releases üzerinden denetim yapar, sistem tepsisinden bildirim gösterir ve tek tıkla indirme imkânı sunar. Sistem tepsisi menüsüne **"Güncellemeleri Denetle"** seçeneği eklendi.
+- **Klasör İçi Çift Tıklama Koruması:** Windows Explorer klasör pencerelerinde (`CabinetWClass`) işlem yaparken çift tıklandığında masaüstü çitlerinin yanlışlıkla gizlenmesi sorunu giderildi; Quick Hide artık yalnızca gerçek masaüstü ön plandayken ve boş alana çift tıklandığında tetiklenir.
+- **Kenar Boyutlandırma İmleç Düzeltmesi:** Çit çerçevesinin kenarından çitin içine geçildiğinde çift yönlü genişletme ok imlecinin takılı kalması hatası giderildi.
 
 ### v1.4.2
 - **Bu Bilgisayar, Geri Dönüşüm Kutusu, Ağ, Denetim Masası** gibi sistem simgeleri çite gönderildiğinde masaüstündeki orijinalleri otomatik olarak gizlenir (`HideDesktopIcons`) ve masaüstü yenilenir.
