@@ -1,6 +1,6 @@
 # Sürüm Geçmişi ve Versiyonlama Kuralı — Masaüstü Çitleri
 
-**Mevcut Sürüm:** `1.5.0`
+**Mevcut Sürüm:** `1.5.1`
 
 ## Versiyonlama Kuralı (Sonraki Güncellemeler İçin)
 - Her yeni güncellemede sürüm numarası otomatik olarak artırılır:
@@ -16,6 +16,9 @@
 ---
 
 ## Sürüm Geçmişi
+
+### v1.5.1
+- **Temiz 2 Satır Simge İsimleri & Tıklanınca Tam İsim:** Çit içindeki uzun isimli simgelerin 3. satırda yarım kesilmesi giderildi. Simgeler normal durumda en fazla 2 satır (`...` kısaltmalı) olarak görünür; uzun isimli bir simgeye tıklandığında tam dosya adı otomatik olarak tam görünümde açılır.
 
 ### v1.5.0
 - **Çit Altına Masaüstü Simgesi Gelmemesi:** Masaüstüne yeni dosya veya klasör kaydedildiğinde, ya da çit taşınıp boyutlandırıldığında çitlerin altına düşen masaüstü simgeleri Stardock Fences benzeri şekilde otomatik olarak en yakın boş masaüstü alanına taşınır.
