@@ -1,6 +1,6 @@
 # Sürüm Geçmişi ve Versiyonlama Kuralı — Masaüstü Çitleri
 
-**Mevcut Sürüm:** `1.5.1`
+**Mevcut Sürüm:** `1.5.2`
 
 ## Versiyonlama Kuralı (Sonraki Güncellemeler İçin)
 - Her yeni güncellemede sürüm numarası otomatik olarak artırılır:
@@ -16,6 +16,10 @@
 ---
 
 ## Sürüm Geçmişi
+
+### v1.5.2
+- **Win + D ve Sağ Alt Köşe (Aero Peek / Masaüstünü Göster) Koruması:** Çit pencerelerine `DWMWA_EXCLUDED_FROM_PEEK` özniteliği eklendi; fare sağ alt köşeye götürüldüğünde (Aero Peek) çitler artık kaybolmaz.
+- `Win + D` ve görev çubuğu sağ alt köşe tıklaması (`Shell_TrayWnd` + `EVENT_SYSTEM_MINIMIZESTART`) sırasında topmost pencereleri atlayan gelişmiş Z-sırası konumlandırması ile çitlerin masaüstü üzerinde görünür kalması sağlandı.
 
 ### v1.5.1
 - **Temiz 2 Satır Simge İsimleri & Tıklanınca Tam İsim:** Çit içindeki uzun isimli simgelerin 3. satırda yarım kesilmesi giderildi. Simgeler normal durumda en fazla 2 satır (`...` kısaltmalı) olarak görünür; uzun isimli bir simgeye tıklandığında tam dosya adı otomatik olarak tam görünümde açılır.
