@@ -1,6 +1,6 @@
 # Sürüm Geçmişi ve Versiyonlama Kuralı — Masaüstü Çitleri
 
-**Mevcut Sürüm:** `1.5.2`
+**Mevcut Sürüm:** `1.6.0`
 
 ## Versiyonlama Kuralı (Sonraki Güncellemeler İçin)
 - Her yeni güncellemede sürüm numarası otomatik olarak artırılır:
@@ -16,6 +16,10 @@
 ---
 
 ## Sürüm Geçmişi
+
+### v1.6.0
+- **Çit İçi Simge Yeniden Adlandırma (Sağ Tık & F2):** Çit içindeki dosya, klasör ve kısayolları sağ tık menüsündeki *"Yeniden Adlandır"* seçeneğiyle veya seçili simgede `F2` tuşuna basarak doğrudan çit içinde yeniden adlandırma desteği eklendi.
+- Kısayolların (`.lnk`) uzantısı otomatik korunur; geçersiz Windows karakterleri ve isim çakışmaları güvenli şekilde engellenir; manuel simge sırası korunur.
 
 ### v1.5.2
 - **Win + D ve Sağ Alt Köşe (Aero Peek / Masaüstünü Göster) Koruması:** Çit pencerelerine `DWMWA_EXCLUDED_FROM_PEEK` özniteliği eklendi; fare sağ alt köşeye götürüldüğünde (Aero Peek) çitler artık kaybolmaz.
