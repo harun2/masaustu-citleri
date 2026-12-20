@@ -1,6 +1,6 @@
 # Sürüm Geçmişi ve Versiyonlama Kuralı — Masaüstü Çitleri
 
-**Mevcut Sürüm:** `1.6.0`
+**Mevcut Sürüm:** `1.6.1`
 
 ## Versiyonlama Kuralı (Sonraki Güncellemeler İçin)
 - Her yeni güncellemede sürüm numarası otomatik olarak artırılır:
@@ -16,6 +16,10 @@
 ---
 
 ## Sürüm Geçmişi
+
+### v1.6.1
+- **Açılışta Fare Takılması (Lag) Düzeltmesi:** Masaüstü çift tıklama kancası (`WH_MOUSE_LL`) ana arayüz thread'inden ayrılıp kendi hafif arka plan mesaj döngüsü thread'ine taşındı; böylece açılış ve yoğun ikon yükleme anlarında fare imleci artık kesinlikle takılmaz.
+- `.lnk` kısayol hedef çözümlemesi ve ilk ikon grupları tembel (asenkron kademeli) yüklemeye alınarak başlangıç akıcılığı artırıldı.
 
 ### v1.6.0
 - **Çit İçi Simge Yeniden Adlandırma (Sağ Tık & F2):** Çit içindeki dosya, klasör ve kısayolları sağ tık menüsündeki *"Yeniden Adlandır"* seçeneğiyle veya seçili simgede `F2` tuşuna basarak doğrudan çit içinde yeniden adlandırma desteği eklendi.
