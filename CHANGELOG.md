@@ -1,6 +1,6 @@
 # Sürüm Geçmişi ve Versiyonlama Kuralı — Masaüstü Çitleri
 
-**Mevcut Sürüm:** `1.7.0`
+**Mevcut Sürüm:** `1.8.0`
 
 ## Versiyonlama Kuralı (Sonraki Güncellemeler İçin)
 - Her yeni güncellemede sürüm numarası otomatik olarak artırılır:
@@ -16,6 +16,12 @@
 ---
 
 ## Sürüm Geçmişi
+
+### v1.8.0
+- **12 Dilli Çoklu Dil Desteği:** Ana dil **Türkçe** olmak üzere **İngilizce, Arapça, Rusça, İspanyolca, Endonezce, Azerice, Felemenkçe, Fransızca, Portekizce, Japonca ve Urduca** dil desteği eklendi.
+- **Bayrak Simgeli Dil Menüsü:** Sistem tepsisi menüsüne yüksek DPI uyumlu vektörel bayrak simgeli **Dil / Language** alt menüsü eklendi; dil değişimi uygulamayı yeniden başlatmadan tüm çit pencerelerini, tepsi menüsünü ve Explorer sağ tık menülerini anlık günceller.
+- **Sağdan Sola (RTL) Düzen Desteği:** Arapça ve Urduca seçildiğinde arayüz yönü otomatik olarak sağdan sola (`RTL`) geçer.
+- **Kurulum Sihirbazı (Setup) Dil Seçimi:** Inno Setup kurulumuna 12 dil seçeneği eklendi; kurulum sırasında seçilen dil uygulamanın ilk açılışında otomatik olarak etkinleşir.
 
 ### v1.7.0
 - **Çit İçi Boş Alan Sağ Tık "Sıralama Ölçütü" Menüsü:** Çit içinde boş alana sağ tıklandığında Windows Explorer benzeri **Sıralama ölçütü** (*Ad, Boyut, Öğe türü, Değiştirme tarihi, Eklenme tarihi, Manuel*), **Artan / Azalan** yön seçimi, **Yenile** ve **Dosya Ekle...** menüsü eklendi.
