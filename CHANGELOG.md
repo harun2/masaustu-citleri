@@ -1,6 +1,6 @@
 # Sürüm Geçmişi ve Versiyonlama Kuralı — Masaüstü Çitleri
 
-**Mevcut Sürüm:** `1.6.1`
+**Mevcut Sürüm:** `1.7.0`
 
 ## Versiyonlama Kuralı (Sonraki Güncellemeler İçin)
 - Her yeni güncellemede sürüm numarası otomatik olarak artırılır:
@@ -16,6 +16,10 @@
 ---
 
 ## Sürüm Geçmişi
+
+### v1.7.0
+- **Çit İçi Boş Alan Sağ Tık "Sıralama Ölçütü" Menüsü:** Çit içinde boş alana sağ tıklandığında Windows Explorer benzeri **Sıralama ölçütü** (*Ad, Boyut, Öğe türü, Değiştirme tarihi, Eklenme tarihi, Manuel*), **Artan / Azalan** yön seçimi, **Yenile** ve **Dosya Ekle...** menüsü eklendi.
+- İsim sıralamasında doğal sayısal sıralama (`dosya2` < `dosya10`) desteği eklendi ve başlık çubuğu sıralama menüsü ile birebir senkronize edildi.
 
 ### v1.6.1
 - **Açılışta Fare Takılması (Lag) Düzeltmesi:** Masaüstü çift tıklama kancası (`WH_MOUSE_LL`) ana arayüz thread'inden ayrılıp kendi hafif arka plan mesaj döngüsü thread'ine taşındı; böylece açılış ve yoğun ikon yükleme anlarında fare imleci artık kesinlikle takılmaz.
