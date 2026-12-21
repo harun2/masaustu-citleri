@@ -18,10 +18,15 @@
 ## Sürüm Geçmişi
 
 ### v1.8.0
-- **12 Dilli Çoklu Dil Desteği:** Ana dil **Türkçe** olmak üzere **İngilizce, Arapça, Rusça, İspanyolca, Endonezce, Azerice, Felemenkçe, Fransızca, Portekizce, Japonca ve Urduca** dil desteği eklendi.
-- **Bayrak Simgeli Dil Menüsü:** Sistem tepsisi menüsüne yüksek DPI uyumlu vektörel bayrak simgeli **Dil / Language** alt menüsü eklendi; dil değişimi uygulamayı yeniden başlatmadan tüm çit pencerelerini, tepsi menüsünü ve Explorer sağ tık menülerini anlık günceller.
-- **Sağdan Sola (RTL) Düzen Desteği:** Arapça ve Urduca seçildiğinde arayüz yönü otomatik olarak sağdan sola (`RTL`) geçer.
-- **Kurulum Sihirbazı (Setup) Dil Seçimi:** Inno Setup kurulumuna 12 dil seçeneği eklendi; kurulum sırasında seçilen dil uygulamanın ilk açılışında otomatik olarak etkinleşir.
+**Türkçe:**
+- **12 Dil Desteği:** Türkçe, İngilizce, Arapça, Rusça, İspanyolca, Endonezce, Azerice, Felemenkçe, Fransızca, Portekizce, Japonca ve Urduca.
+- **Bayrak Simgeli Canlı Değişim & RTL:** Sistem tepsisinden yeniden başlatmadan anlık dil değişimi (Explorer sağ tık dahil); Arapça ve Urduca için RTL düzeni.
+- **Kurulum Dili (Setup):** Inno Setup sihirbazında 12 dil seçimi ve ilk açılışta otomatik aktarım.
+
+**English:**
+- **12 Languages:** TR, EN, AR, RU, ES, ID, AZ, NL, FR, PT, JA, UR.
+- **Flag Switcher & RTL:** Live tray language menu (updates Explorer menus too) with RTL support for Arabic & Urdu.
+- **Multi-language Setup:** Language picker during install, applied automatically on first launch.
 
 ### v1.7.0
 - **Çit İçi Boş Alan Sağ Tık "Sıralama Ölçütü" Menüsü:** Çit içinde boş alana sağ tıklandığında Windows Explorer benzeri **Sıralama ölçütü** (*Ad, Boyut, Öğe türü, Değiştirme tarihi, Eklenme tarihi, Manuel*), **Artan / Azalan** yön seçimi, **Yenile** ve **Dosya Ekle...** menüsü eklendi.
