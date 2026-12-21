@@ -5,7 +5,7 @@
 
   <p>
     <a href="https://github.com/harun2/masaustu-citleri/releases/latest">
-      <img src="https://img.shields.io/badge/Sürüm-v1.7.0-2563EB?style=for-the-badge" alt="Sürüm v1.7.0" />
+      <img src="https://img.shields.io/badge/Sürüm-v1.8.0-2563EB?style=for-the-badge" alt="Sürüm v1.8.0" />
     </a>
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0EA5E9?style=for-the-badge" alt="Windows 10/11" />
     <img src="https://img.shields.io/badge/Kurulum-Ücretsiz-8B5CF6?style=for-the-badge" alt="Ücretsiz" />
@@ -14,7 +14,7 @@
   <p>
     <a href="https://harun2.github.io/masaustu-citleri/"><strong>🌐 Tanıtım ve İndirme Sayfası</strong></a>
     &nbsp;•&nbsp;
-    <a href="https://github.com/harun2/masaustu-citleri/releases/latest"><strong>⬇️ Son Sürümü İndir (v1.7.0)</strong></a>
+    <a href="https://github.com/harun2/masaustu-citleri/releases/latest"><strong>⬇️ Son Sürümü İndir (v1.8.0)</strong></a>
     &nbsp;•&nbsp;
     <a href="CHANGELOG.md"><strong>📋 Sürüm Geçmişi</strong></a>
   </p>
@@ -34,12 +34,13 @@
 | **🖼️ Resim Önizlemeleri & Manuel Sıralama** | Resim dosyaları küçük önizleme (thumbnail) ile görünür. Simgeleri çit içinde sürükleyip manuel sıralayabilir veya çitten çite taşıyabilirsin. |
 | **🔍 Anlık Hızlı Arama** | Bir çit odaktayken yazmaya başlaman yeterli; simgeler anlık filtrelenir (`ESC` ile kapanır). |
 | **💾 Yedekleme & Güvenli Geri Yükleme** | Tüm düzenini tek bir `.zip` arşiviyle yedekleyip geri yükleyebilir veya tek tıkla tüm simgeleri masaüstüne geri taşıyabilirsin. |
+| **🌐 12 Dil Desteği (Bayrak Simgeli & RTL)** | Türkçe, İngilizce, Arapça (RTL), Rusça, İspanyolca, Endonezce, Azerice, Felemenkçe, Fransızca, Portekizce, Japonca ve Urduca (RTL) — kurulumda ve sistem tepsisinde anlık dil seçimi. |
 
 ---
 
 ## ⬇️ Kurulum (Önerilen)
 
-1. [**Sürümler (Releases)**](https://github.com/harun2/masaustu-citleri/releases/latest) sayfasından **`MasaustuCitleri-Setup-v1.7.0.exe`** dosyasını indir.
+1. [**Sürümler (Releases)**](https://github.com/harun2/masaustu-citleri/releases/latest) sayfasından **`MasaustuCitleri-Setup-v1.8.0.exe`** dosyasını indir.
 2. Kurulumu normal kullanıcı yetkisiyle çalıştır (yönetici şifresi istemez).
 3. İstersen *"Windows açıldığında otomatik başlat"* seçeneğini işaretli bırak.
 4. Kurulum bittiğinde uygulama sistem tepsisinde başlar ve masaüstün hemen düzenlenmeye hazır olur.
