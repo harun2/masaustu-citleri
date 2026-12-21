@@ -34,6 +34,16 @@
 
 ---
 
+## 📸 Ekran Görüntüleri / Screenshots
+
+![Masaüstü Çitleri — Ana Görünüm](docs/screenshot-main.jpg)
+
+| Renkli Cam Temalar / Color Themes | 12 Dil & Bayrak Menüsü / 12 Languages |
+| :---: | :---: |
+| ![Renkli Cam Temalar](docs/screenshot-themes.jpg) | ![12 Dil ve Bayrak Menüsü](docs/screenshot-languages.png) |
+
+---
+
 ## ✨ Öne Çıkan Özellikler
 
 | Özellik | Açıklama |
