@@ -1,8 +1,8 @@
 <div align="center">
   <img src="docs/logo.png" alt="Masaüstü Çitleri" width="112" />
   <h1>Masaüstü Çitleri</h1>
-  <p><strong>Stardock Fences ücretsiz alternatifi — Windows 10 &amp; 11 için hafif, modern ve yarı saydam masaüstü simge düzenleyici</strong></p>
-  <p><em>Free Stardock Fences alternative for Windows 10 &amp; 11 — 12 Languages</em></p>
+  <p><strong>Windows 10 &amp; 11 için ücretsiz, hafif, modern ve yarı saydam masaüstü simge düzenleyici</strong></p>
+  <p><em>Free, lightweight Windows 10 &amp; 11 desktop icon organizer — 12 Languages</em></p>
 
   <p>
     <a href="https://github.com/harun2/masaustu-citleri/releases/latest">
@@ -26,7 +26,7 @@
 
 ## 🌍 English Overview & Supported Languages
 
-**Desktop Fences (Masaüstü Çitleri)** is a free, lightweight Stardock Fences alternative for **Windows 10 & 11** featuring translucent customizable fences, live Folder Portals, snapping alignment, `Win + D` protection, Quick Hide, Explorer context menus, smart auto-sorting rules, and full **12-language support** (including **RTL** layouts for Arabic & Urdu).
+**Desktop Fences (Masaüstü Çitleri)** is a free, lightweight desktop icon organizer for **Windows 10 & 11** featuring translucent customizable fences, live Folder Portals, snapping alignment, `Win + D` protection, Quick Hide, Explorer context menus, smart auto-sorting rules, and full **12-language support** (including **RTL** layouts for Arabic & Urdu).
 
 - **Download:** Get **`MasaustuCitleri-Setup-v1.8.0.exe`** from [**Latest Releases**](https://github.com/harun2/masaustu-citleri/releases/latest).
 - **Install:** Run the installer as a standard user (no administrator password required) and pick your language during setup. You can also switch languages anytime from the system tray menu without restarting.
