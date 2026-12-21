@@ -95,6 +95,19 @@
       background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border);
     }
 
+    .gallery { margin-bottom: 52px; display: flex; flex-direction: column; gap: 18px; }
+    .gallery-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; align-items: stretch; }
+    .shot-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 14px; backdrop-filter: blur(12px);
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .shot-card a { display: block; border-radius: 10px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); }
+    .shot-card img { width: 100%; height: auto; display: block; transition: transform 0.2s ease; }
+    .shot-card a:hover img { transform: scale(1.015); }
+    .shot-card.contain img { max-height: 360px; object-fit: contain; background: rgba(0, 0, 0, 0.28); }
+    .shot-caption { font-size: 0.88rem; color: var(--muted); text-align: center; }
+
     .section-title {
       font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; letter-spacing: -0.015em;
     }
@@ -178,6 +191,30 @@
       </div>
       <div class="lang-strip">
         🌐 <strong>12 Dil / Languages:</strong> Türkçe • English • العربية (RTL) • Русский • Español • Bahasa Indonesia • Azərbaycan dili • Nederlands • Français • Português • 日本語 • اردو (RTL)
+      </div>
+    </section>
+
+    <h2 class="section-title" id="ekran-goruntuleri">Ekran Görüntüleri / Screenshots</h2>
+    <section class="gallery">
+      <div class="shot-card">
+        <a href="screenshot-main.jpg" target="_blank" rel="noopener">
+          <img src="screenshot-main.jpg" alt="Masaüstü Çitleri ana görünüm" loading="lazy" />
+        </a>
+        <div class="shot-caption">Yarı saydam çitler, klasörler, resim önizlemeleri ve uygulama kısayolları</div>
+      </div>
+      <div class="gallery-row">
+        <div class="shot-card contain">
+          <a href="screenshot-themes.jpg" target="_blank" rel="noopener">
+            <img src="screenshot-themes.jpg" alt="Renkli cam tema seçenekleri" loading="lazy" />
+          </a>
+          <div class="shot-caption">Renkli cam temalar ve özelleştirilebilir saydamlık / Color Themes</div>
+        </div>
+        <div class="shot-card contain">
+          <a href="screenshot-languages.png" target="_blank" rel="noopener">
+            <img src="screenshot-languages.png" alt="12 dil ve bayrak menüsü" loading="lazy" />
+          </a>
+          <div class="shot-caption">Bayrak simgeli 12 dilli sistem tepsisi menüsü / 12 Languages Menu</div>
+        </div>
       </div>
     </section>
 
