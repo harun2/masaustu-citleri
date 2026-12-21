@@ -48,7 +48,7 @@
 - **Temiz 2 Satır Simge İsimleri & Tıklanınca Tam İsim:** Çit içindeki uzun isimli simgelerin 3. satırda yarım kesilmesi giderildi. Simgeler normal durumda en fazla 2 satır (`...` kısaltmalı) olarak görünür; uzun isimli bir simgeye tıklandığında tam dosya adı otomatik olarak tam görünümde açılır.
 
 ### v1.5.0
-- **Çit Altına Masaüstü Simgesi Gelmemesi:** Masaüstüne yeni dosya veya klasör kaydedildiğinde, ya da çit taşınıp boyutlandırıldığında çitlerin altına düşen masaüstü simgeleri Stardock Fences benzeri şekilde otomatik olarak en yakın boş masaüstü alanına taşınır.
+- **Çit Altına Masaüstü Simgesi Gelmemesi:** Masaüstüne yeni dosya veya klasör kaydedildiğinde, ya da çit taşınıp boyutlandırıldığında çitlerin altına düşen masaüstü simgeleri otomatik olarak en yakın boş masaüstü alanına taşınır.
 - **Otomatik GitHub Güncelleme Bildirimi:** Uygulama yeni bir sürüm yayınlandığında arka planda GitHub Releases üzerinden denetim yapar, sistem tepsisinden bildirim gösterir ve tek tıkla indirme imkânı sunar. Sistem tepsisi menüsüne **"Güncellemeleri Denetle"** seçeneği eklendi.
 - **Klasör İçi Çift Tıklama Koruması:** Windows Explorer klasör pencerelerinde (`CabinetWClass`) işlem yaparken çift tıklandığında masaüstü çitlerinin yanlışlıkla gizlenmesi sorunu giderildi; Quick Hide artık yalnızca gerçek masaüstü ön plandayken ve boş alana çift tıklandığında tetiklenir.
 - **Kenar Boyutlandırma İmleç Düzeltmesi:** Çit çerçevesinin kenarından çitin içine geçildiğinde çift yönlü genişletme ok imlecinin takılı kalması hatası giderildi.
