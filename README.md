@@ -6,7 +6,7 @@
 
   <p>
     <a href="https://github.com/harun2/masaustu-citleri/releases/latest">
-      <img src="https://img.shields.io/badge/Sürüm-v1.8.0-2563EB?style=for-the-badge" alt="Sürüm v1.8.0" />
+      <img src="https://img.shields.io/badge/Sürüm-v1.8.1-2563EB?style=for-the-badge" alt="Sürüm v1.8.1" />
     </a>
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0EA5E9?style=for-the-badge" alt="Windows 10/11" />
     <img src="https://img.shields.io/badge/Languages-12-10B981?style=for-the-badge" alt="12 Languages" />
@@ -16,7 +16,7 @@
   <p>
     <a href="https://harun2.github.io/masaustu-citleri/"><strong>🌐 Tanıtım ve İndirme Sayfası</strong></a>
     &nbsp;•&nbsp;
-    <a href="https://github.com/harun2/masaustu-citleri/releases/latest"><strong>⬇️ Son Sürümü İndir (v1.8.0)</strong></a>
+    <a href="https://github.com/harun2/masaustu-citleri/releases/latest"><strong>⬇️ Son Sürümü İndir (v1.8.1)</strong></a>
     &nbsp;•&nbsp;
     <a href="CHANGELOG.md"><strong>📋 Sürüm Geçmişi</strong></a>
   </p>
@@ -28,7 +28,7 @@
 
 **Desktop Fences (Masaüstü Çitleri)** is a free, lightweight desktop icon organizer for **Windows 10 & 11** featuring translucent customizable fences, live Folder Portals, snapping alignment, `Win + D` protection, Quick Hide, Explorer context menus, smart auto-sorting rules, and full **12-language support** (including **RTL** layouts for Arabic & Urdu).
 
-- **Download:** Get **`MasaustuCitleri-Setup-v1.8.0.exe`** from [**Latest Releases**](https://github.com/harun2/masaustu-citleri/releases/latest).
+- **Download:** Get **`MasaustuCitleri-Setup-v1.8.1.exe`** from [**Latest Releases**](https://github.com/harun2/masaustu-citleri/releases/latest).
 - **Install:** Run the installer as a standard user (no administrator password required) and pick your language during setup. You can also switch languages anytime from the system tray menu without restarting.
 - **Supported Languages (12):** Türkçe • English • العربية (RTL) • Русский • Español • Bahasa Indonesia • Azərbaycan dili • Nederlands • Français • Português • 日本語 • اردو (RTL)
 
@@ -62,7 +62,7 @@
 
 ## ⬇️ Kurulum (Önerilen)
 
-1. [**Sürümler (Releases)**](https://github.com/harun2/masaustu-citleri/releases/latest) sayfasından **`MasaustuCitleri-Setup-v1.8.0.exe`** dosyasını indir.
+1. [**Sürümler (Releases)**](https://github.com/harun2/masaustu-citleri/releases/latest) sayfasından **`MasaustuCitleri-Setup-v1.8.1.exe`** dosyasını indir.
 2. Kurulumu normal kullanıcı yetkisiyle çalıştır (yönetici şifresi istemez).
 3. İstersen *"Windows açıldığında otomatik başlat"* seçeneğini işaretli bırak.
 4. Kurulum bittiğinde uygulama sistem tepsisinde başlar ve masaüstün hemen düzenlenmeye hazır olur.
