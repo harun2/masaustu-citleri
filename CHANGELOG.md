@@ -1,6 +1,6 @@
 # Sürüm Geçmişi ve Versiyonlama Kuralı — Masaüstü Çitleri
 
-**Mevcut Sürüm:** `1.8.0`
+**Mevcut Sürüm:** `1.8.1`
 
 ## Versiyonlama Kuralı (Sonraki Güncellemeler İçin)
 - Her yeni güncellemede sürüm numarası otomatik olarak artırılır:
@@ -16,6 +16,15 @@
 ---
 
 ## Sürüm Geçmişi
+
+### v1.8.1
+**Türkçe:**
+- **Çit İçi Terminal/Kısayol Başlatma Düzeltmesi:** Çit içindeki kısayol ve uygulamalar artık doğrudan Windows Explorer (`explorer.exe`) kabuk bağlamı ve doğru çalışma diziniyle başlatılır; PyInstaller/Python ortam değişkenlerinin alt süreçlere sızması nedeniyle terminal uygulamalarının açılmama sorunu giderildi.
+- Explorer COM erişilemediğinde devreye giren temiz ortamlı (`cwd` destekli) yedek başlatma mekanizması eklendi.
+
+**English:**
+- **Fixed Launching Terminal Apps & Shortcuts Inside Fences:** Items opened from inside a fence now launch through the Windows Explorer (`explorer.exe`) shell context with the proper working directory, preventing inherited PyInstaller/Python environment variables from breaking terminal apps.
+- Added a clean-environment fallback launcher with explicit `cwd` support if Explorer COM is unavailable.
 
 ### v1.8.0
 **Türkçe:**
